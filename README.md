@@ -1,7 +1,7 @@
 Hi! My name is Jacob Meuser
 =============================
 
-Frontend Software Engineer
+Software Engineer
 --------------------------
 
 I am currently immersing myself in front and back end web development. I really enjoy building fine-tuned, practical applications. I have previously been an open source contributor, mostly coding in C for the OpenBSD project.
